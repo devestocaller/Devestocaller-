@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=34&duration=3000&pause=1000&color=FF6B81&center=true&vCenter=true&width=700&lines=subspace+And+B.zuka+biggest+fitchkin" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=FF6B81&center=true&vCenter=true&width=700&lines=call+me+Akagiri+or+Lexy" />
 </p>
 
 <p align="center">
